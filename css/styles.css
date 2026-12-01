@@ -37,16 +37,8 @@ body {
 }
 
 
-.fa-footer {
-    background-color: var(--primaryColor);
-    padding: 25px;
-}
 
-.fa-footer {
-    color: white;
-    font-size: 25px;
-    margin: 15px;
-}
+
 
 .imed-img {
     width: 100%;
